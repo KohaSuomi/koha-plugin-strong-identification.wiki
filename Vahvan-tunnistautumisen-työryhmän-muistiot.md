@@ -1,6 +1,6 @@
 ## Palaveri 5.11.2026
 
-Läsnä: Anneli, Johanna, Emmi, Kati, Elina, Iina, Hanna, Janne
+Läsnä: Anneli, Johanna, Emmi, Kati, Elina, Iina, Hanna, Janne, Tuomas, Pirkko-Liisa
 
 * Valmiina:
   * REST-rajapinta, jolla haetaan:
