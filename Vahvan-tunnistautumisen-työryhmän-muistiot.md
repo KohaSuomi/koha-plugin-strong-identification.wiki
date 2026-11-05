@@ -28,8 +28,8 @@ Läsnä:
      * Säilytysaika: 2 viikkoa
 
   * voidaan hyödyntää asetuksia:
-     * PatronSelfRegistrationDefaultCategory               -> voidaan määritellä asiakastyyppi itse rekisteröityneelle asiakkaalle
-     * PatronSelfRegistrationExpireTemporaryAccountsDelay  -> määritellään aika, jonka jälkeen kyseiset asiakkaat siivotaan kannasta pois ajolla cleanup_database.pl
+     * `PatronSelfRegistrationDefaultCategory`               -> voidaan määritellä asiakastyyppi itse rekisteröityneelle asiakkaalle
+     * `PatronSelfRegistrationExpireTemporaryAccountsDelay`  -> määritellään aika, jonka jälkeen kyseiset asiakkaat siivotaan kannasta pois ajolla cleanup_database.pl
      
 * Vielä pohdittavana:     
      * yhteys Suomi.fi-rajapintaan
@@ -39,4 +39,6 @@ Läsnä:
            * Teknisesti voitaisiin mahdollisesti käyttää huoltajan kirjastokortin numeroa silloin, kun sellainen on olemassa.
         * Muissa tapauksissa huoltajan tiedot voitaisiin kirjoittaa lomakkeelle ja ne siirtyisivät Kohaan esim. huollettavan asiakkaan Ei-asiakas-takaaja-kenttiin. Korttia haettaessa tiedot sitten täydennettäisiin.
      * Katin ehdotus 25.8.2026: Koha ilmoittamaan asiakastietoa tallentaessa asiakastyypin muutostarpeen, kun asiakastyyppinä on Vahva tunnistautuja.
-     * Hyödynnetäänkö asetusta PatronDuplicateMatchingAddFields  -> määritetään, mitä borrowers-taulun kenttiä käytetään, kun tarkistetaan, onko lisättävä asiakas jo ennestään tietokannassa
+     * Hyödynnetäänkö asetusta `PatronDuplicateMatchingAddFields` -> määritetään, mitä borrowers-taulun kenttiä käytetään, kun tarkistetaan, onko lisättävä asiakas jo ennestään tietokannassa
+     * varaustunnuksen lisääminen/tarkistaminen rekistöröitymisen yhtydessä
+       * tätä on joskus ehdotettu, onko tarvetta?
