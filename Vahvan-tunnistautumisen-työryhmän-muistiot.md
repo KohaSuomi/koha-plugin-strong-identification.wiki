@@ -49,6 +49,7 @@ Päätetty:
   * Tämän jälkeen tutkitaan digitaallisen kirjatokortin luomista.
 * Varaustunnus-kenttä lisätään lomakkeelle, mutta ei-pakollisena.
 * Kaikilla kimpoilla ei ole käytössä kutsumanimi-kenttää tai etunimi-kenttään on lisättävä kaikki etunimet.
+ * Lisätään etunimi-kenttään kaikki Suomi.fi:stä tulevat etunimet.
 * Viestiasetuksien lisäämisestä kysytään lomakkeella ja ne lisätään käyttäjälle automaattisesti. Vaskin rekisteröitymislomakkeella on valmiit kysymykset, joita voi hyödyntää.
 * Lomakkeella kysytään takaajan mahdollista korttinumeroa ja sen oikeellisuus on varmennettava syöttämällä pin-koodi.
 * Suomi.fi-rajapinnan testausmahdollisuutta selvitellään Joensuun kanssa.
