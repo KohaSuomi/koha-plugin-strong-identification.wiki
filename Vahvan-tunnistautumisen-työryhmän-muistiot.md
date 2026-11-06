@@ -1,6 +1,6 @@
 ## Palaveri 5.11.2026
 
-Läsnä: Anneli, Johanna, Emmi, Kati, Elina, Iina, Hanna, Janne, Tuomas, Pirkko-Liisa
+Läsnä: Anneli Österman, Johanna Räisä ja Emmi Takkinen (Koha-Suomi), Kati Sillgren (Helle), Elina Uotila (Kirkes), Iina Niemi (Vaski), Hanna Hyttinen (Vaara), Janne Seppänen (Lastu), Tuomas Kunttu (Kyyti), Pirkko-Liisa Lauhikari (OUTI)
 
 * Valmiina:
   * REST-rajapinta, jolla haetaan:
