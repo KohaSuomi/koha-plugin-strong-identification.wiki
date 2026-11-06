@@ -40,5 +40,19 @@ Läsnä: Anneli, Johanna, Emmi, Kati, Elina, Iina, Hanna, Janne, Tuomas, Pirkko-
         * Muissa tapauksissa huoltajan tiedot voitaisiin kirjoittaa lomakkeelle ja ne siirtyisivät Kohaan esim. huollettavan asiakkaan Ei-asiakas-takaaja-kenttiin. Korttia haettaessa tiedot sitten täydennettäisiin.
      * Katin ehdotus 25.8.2026: Koha ilmoittamaan asiakastietoa tallentaessa asiakastyypin muutostarpeen, kun asiakastyyppinä on Vahva tunnistautuja.
      * Hyödynnetäänkö asetusta `PatronDuplicateMatchingAddFields` -> määritetään, mitä borrowers-taulun kenttiä käytetään, kun tarkistetaan, onko lisättävä asiakas jo ennestään tietokannassa
-     * varaustunnuksen lisääminen/tarkistaminen rekistöröitymisen yhtydessä
+     * varaustunnuksen lisääminen/tarkistaminen rekistöröitymisen yhteydessä
        * tätä on joskus ehdotettu, onko tarvetta?
+
+Päätetty:
+* Aluksi vain hetullisten asiakkaiden rekisteröinti mahdolliseksi Suomi.fi-tunnistautumisen kautta
+  * Seuraavassa vaiheessa myös hetuttomien asiakkaiden rekisteröinti.
+  * Tämän jälkeen tutkitaan digitaallisen kirjatokortin luomista.
+* Varaustunnus-kenttä lisätään lomakkeelle, mutta ei-pakollisena.
+* Kaikilla kimpoilla ei ole käytössä kutsumanimi-kenttää tai etunimi-kenttään on lisättävä kaikki etunimet.
+* Viestiasetuksien lisäämisestä kysytään lomakkeella ja ne lisätään käyttäjälle automaattisesti. Vaskin rekisteröitymislomakkeella on valmiit kysymykset, joita voi hyödyntää.
+* Lomakkeella kysytään takaajan mahdollista korttinumeroa ja sen oikeellisuus on varmennettava syöttämällä pin-koodi.
+* Suomi.fi-rajapinnan testausmahdollisuutta selvitellään Joensuun kanssa.
+* Jo olemassa olevan asiakkuuden voi tarkistaa tässä vaiheessa hetulla, PatronDuplicateMatchingAddFields-asetusta ei tarvita.
+* Luodaan uusi viestipohja kortin noutomuistutukselle ja croni lähettämään muistutus (lähetys lasketaan asiakkuuden luontipäivästä).
+* Luodaan JS-rimpsu, joka disabloi HAKEMUS-asiakastyypin korttinumeron, näin varmistetaan asiakastyypin vaihtaminen kun asiakas tulee noutamaan korttia.
+* Estetään lainaus yms. laina- ja maksusäännöillä HAKEMUS-asiakastyypeiltä.
